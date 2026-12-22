@@ -24,9 +24,9 @@ A breach is a day when the loss was bigger than the VaR. The test covers 4,759 d
 
 ## Which method I would trust
 
-I trust recent volatility more. I believe avoiding the downside from potential black swan events is more important than being consistently right a bit more often.
+I would trust the recent-volatility method more. It had more breaches overall than historical simulation (86 against 62), but they were less bunched together: 5 in 2008 against 16, and at most 11 in any 250 days against 16. For a bank, repeated large losses in a short time are more dangerous than the same number spread over several years.
 
-The method can't predict a crash. It adapts once volatility starts to rise, which is why it had 5 breaches in 2008, compared with 16 for the historical method.
+The method can't predict a crash, and it did no better in 2020 (10 breaches against 9), but it adapts quickly once volatility rises. Its extra breaches probably come from assuming normal returns, so my next step would be to try a distribution with fatter tails.
 
 ## Method
 
