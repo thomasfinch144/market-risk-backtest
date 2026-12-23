@@ -20,7 +20,9 @@ A breach is a day when the loss was bigger than the VaR. The test covers 4,759 d
 - The recent-volatility method had only 5 breaches in 2008, because it reacts quickly when markets become more volatile. It still had too many overall, as it also assumes a normal distribution.
 - At their worst, all three reached the red zone of the Basel bank rules (10 or more breaches in 250 trading days).
 
-![Recent-volatility VaR over time, compared with the historical VaR for the whole period](chart.png)
+![Daily returns from July 2008 to June 2009 with each method's VaR. The recent-volatility line drops fastest as losses grow.](chart.png)
+
+In this chart, a bar below a line is a breach of that method.
 
 ## Which method I would trust
 
@@ -54,4 +56,6 @@ The first cell downloads the prices from Yahoo Finance. They aren't included her
 
 ## How I used AI
 
-I built this with help from Claude, an AI assistant. It suggested the project, wrote the set-up code (loading data, tables and the chart), explained the methods, gave me hints, checked my work, and drafted the notebook headings and this README. I wrote the numbered calculations in the notebook (1 to 12).
+I wrote the risk calculations: the daily returns, the three VaR methods, Expected Shortfall, the breach counts and the backtest statistics.
+
+Claude, an AI assistant, suggested the project, explained the methods, gave me hints and checked my work. It also wrote the set-up code (loading data, tables and charts), laid out the notebook, and drafted its text and this README, including the written findings.
